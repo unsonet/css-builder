@@ -1,0 +1,15 @@
+{
+  "name": "@unsonet/css-builder",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "css-builder": "./src/bin/cli.js"
+  },
+  "dependencies": {
+    "@unsonet/nodejs-utils": "workspace:*",
+    "sass": "^1.63.0",
+    "tslib": "^2.3.0"
+  }
+}
